@@ -1,4 +1,4 @@
-﻿pywin32==312
+pywin32==312
 openpyxl==3.1.5
 pypdf==7.2.0
 pytesseract==0.3.13
